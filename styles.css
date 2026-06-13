@@ -115,13 +115,11 @@ p {
 }
 
 .hero-copy {
-  min-height: 340px;
-  padding: clamp(32px, 7vw, 76px);
+  min-height: 260px;
+  padding: clamp(24px, 5vw, 48px);
   border-radius: 8px;
   color: #fff;
-  background:
-    linear-gradient(rgba(10, 45, 29, 0.72), rgba(10, 45, 29, 0.84)),
-    url("https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1400&q=80") center/cover;
+  background: linear-gradient(135deg, #0f5b39, #205f9f);
   box-shadow: var(--shadow);
 }
 
@@ -433,6 +431,14 @@ tr:last-child td {
     grid-template-columns: 1fr;
   }
 
+  .search-panel {
+    order: -1;
+  }
+
+  .hero-copy {
+    min-height: auto;
+  }
+
   .form-grid,
   .metric-grid,
   .stat-grid {
@@ -454,7 +460,25 @@ tr:last-child td {
 @media (max-width: 560px) {
   .app-shell {
     width: min(100% - 20px, 1220px);
-    padding-top: 14px;
+    padding-top: 10px;
+  }
+
+  .topbar {
+    margin-bottom: 12px;
+    gap: 8px;
+  }
+
+  h1 {
+    font-size: 1.35rem;
+  }
+
+  h2 {
+    font-size: 1.55rem;
+    line-height: 1.08;
+  }
+
+  .student-portal {
+    gap: 12px;
   }
 
   .inline-form,
@@ -472,7 +496,21 @@ tr:last-child td {
   .admin-login,
   .dashboard,
   .panel-form {
-    padding: 18px;
+    padding: 14px;
+  }
+
+  .hero-copy {
+    box-shadow: none;
+  }
+
+  .hero-copy p {
+    margin-bottom: 0;
+  }
+
+  .mode-badge {
+    width: max-content;
+    padding: 6px 9px;
+    font-size: 0.76rem;
   }
 
   .result-top,
